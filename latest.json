@@ -1,19 +1,23 @@
 {
-  "versionCode": 59815,
-  "versionName": "5.9.8-anan.15",
-  "tag": "v5.9.8-anan.15",
-  "notes": "安安影视 5.9.8-anan.15（versionCode 59815）\n\n更新内容：\n1. Python / QuickJS 直接内置安装包，首次启动后台自动释放就绪，无需手动安装子模块（模块页显示已安装，不可误删）。\n2. 在线升级大提速：新增高速 CDN 首选下载线路（国内几秒下完），自动回退加速镜像与 GitHub 官方源；检查更新改走静态清单绕开 GitHub API 限流；下载完成自动校验 SHA256 与包名。\n3. 加快启动速度：上次成功配置本地缓存秒开首屏、内嵌模块后台预释放、本地 HTTP 服务与模块清理移到后台线程、投屏 DLNA 延迟 8 秒自启减少开机争抢。",
-  "pageUrl": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/tag/v5.9.8-anan.15",
+  "versionCode": 59816,
+  "versionName": "5.9.8-anan.16",
+  "tag": "v5.9.8-anan.16",
+  "notes": "安安影视 5.9.8-anan.16（versionCode 59816）\n\n更新内容：\n1. 播放页控制栏移除「弹幕云搜」按钮。弹幕相关只保留两项：视轨之后的「弹幕」（只负责开/关）与「弹幕搜索」（按片名+集数搜索并切换弹幕源）。\n2. 说明：此前 .15 正式包本就不含该按钮，本版把残留在代码里的这段未完成实现彻底清掉，确保后续任何构建都不会再出现。\n3. 弹幕源面板仍可通过长按「弹幕」按钮打开，用于手动加载弹幕链接、切换已找到的源与弹幕设置。\n\n小米盒子（32 位）选 armeabi-v7a；64 位设备选 arm64-v8a。",
+  "pageUrl": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/tag/v5.9.8-anan.16",
   "armv7": {
-    "url": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/download/v5.9.8-anan.15/AnAnTV-5.9.8-anan.15-armeabi-v7a.apk",
-    "cdnUrl": "https://aka.doubaocdn.com/s/FrMFWMwes9",
-    "size": 45752599,
-    "sha256": "2c78909ab1342ecdc59161f8a9765caafb132b6df41df18406398f17ed0c2e1f"
+    "url": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/download/v5.9.8-anan.16/AnAnTV-5.9.8-anan.16-armeabi-v7a.apk",
+    "cdnUrl": "https://aka.doubaocdn.com/s/hHGGmKzqN5",
+    "size": 45752603,
+    "sha256": "005723f3408212fa92fe14aa89dac0a25e9af19fdfc5d04e4ab047c8ad1eb930"
   },
   "arm64": {
-    "url": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/download/v5.9.8-anan.15/AnAnTV-5.9.8-anan.15-arm64-v8a.apk",
-    "cdnUrl": "https://aka.doubaocdn.com/s/fIO7GFNnku",
-    "size": 52707925,
-    "sha256": "e7a784c429609d4ed116c71fb313153bfcac1ae28e229d24a2459932427a33cd"
+    "url": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/download/v5.9.8-anan.16/AnAnTV-5.9.8-anan.16-arm64-v8a.apk",
+    "cdnUrl": "https://aka.doubaocdn.com/s/tTLCdsrVgO",
+    "size": 52707929,
+    "sha256": "7454fd0ddcad689438e4b3cc5806c9f38f78f8b9b73e57c74da43a76f0ae882e"
+  },
+  "sha256Sums": {
+    "url": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/download/v5.9.8-anan.16/SHA256SUMS-anan.16.txt",
+    "cdnUrl": "https://aka.doubaocdn.com/s/BgmXoigGqF"
   }
 }
