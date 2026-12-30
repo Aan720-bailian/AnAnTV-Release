@@ -1,0 +1,17 @@
+{
+  "versionCode": 59814,
+  "versionName": "5.9.8-anan.14",
+  "tag": "v5.9.8-anan.14",
+  "notes": "安安影视 5.9.8-anan.14（versionCode 59814）\n\n更新内容：\n1. Python / QuickJS 直接内置安装包，首次启动后台自动释放就绪，无需手动安装子模块。\n2. 修复在线升级：静态清单多通道检查绕开接口限流、加速镜像与官方源自动切换、SHA256 校验。\n3. 加快启动速度：配置缓存秒开首屏、本地服务与模块清理移后台线程、投屏延迟自启。",
+  "pageUrl": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/tag/v5.9.8-anan.14",
+  "armv7": {
+    "url": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/download/v5.9.8-anan.14/AnAnTV-5.9.8-anan.14-armeabi-v7a.apk",
+    "size": 45752599,
+    "sha256": "2c6d824a7a40bacd21a657a55a55845fd29485c2238d680bc1789a53f3ff24e0"
+  },
+  "arm64": {
+    "url": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/download/v5.9.8-anan.14/AnAnTV-5.9.8-anan.14-arm64-v8a.apk",
+    "size": 52707925,
+    "sha256": "c65728148c9454e3d9af0e98529adfdf36df35f373855a284bb37aa77f97dd01"
+  }
+}
