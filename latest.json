@@ -1,23 +1,23 @@
 {
-  "versionCode": 59816,
-  "versionName": "5.9.8-anan.16",
-  "tag": "v5.9.8-anan.16",
-  "notes": "安安影视 5.9.8-anan.16（versionCode 59816）\n\n更新内容：\n1. 播放页控制栏移除「弹幕云搜」按钮。弹幕相关只保留两项：视轨之后的「弹幕」（只负责开/关）与「弹幕搜索」（按片名+集数搜索并切换弹幕源）。\n2. 说明：此前 .15 正式包本就不含该按钮，本版把残留在代码里的这段未完成实现彻底清掉，确保后续任何构建都不会再出现。\n3. 弹幕源面板仍可通过长按「弹幕」按钮打开，用于手动加载弹幕链接、切换已找到的源与弹幕设置。\n\n小米盒子（32 位）选 armeabi-v7a；64 位设备选 arm64-v8a。",
-  "pageUrl": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/tag/v5.9.8-anan.16",
+  "versionCode": 59817,
+  "versionName": "5.9.8-anan.17",
+  "tag": "v5.9.8-anan.17",
+  "notes": "安安影视 5.9.8-anan.17（versionCode 59817）\n\n更新内容：\n1. 播放页控制栏彻底移除「弹幕云搜」按钮。弹幕相关只保留「弹幕」（只管开/关）与「弹幕搜索」（按片名+集数搜索并切换源），顺序为 视轨 → 弹幕 → 弹幕搜索。\n2. 修复在线更新误判「已是最新」：原来只认第一个能连上的清单源，jsDelivr 的 @main 分支会缓存最长 12 小时，导致刚发新版却提示无更新。现在会把三个清单源（gh-proxy 转发 raw、jsDelivr、GitHub raw）全部取回来，取 versionCode 最大的那份判断，并逐个记入诊断日志。\n3. 弹幕源面板仍可通过长按「弹幕」按钮打开，用于加载自定义弹幕链接、切换已找到的源与进入弹幕设置。\n\n小米盒子（32 位）选 armeabi-v7a；64 位设备选 arm64-v8a。",
+  "pageUrl": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/tag/v5.9.8-anan.17",
   "armv7": {
-    "url": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/download/v5.9.8-anan.16/AnAnTV-5.9.8-anan.16-armeabi-v7a.apk",
-    "cdnUrl": "https://aka.doubaocdn.com/s/hHGGmKzqN5",
-    "size": 45752603,
-    "sha256": "005723f3408212fa92fe14aa89dac0a25e9af19fdfc5d04e4ab047c8ad1eb930"
+    "url": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/download/v5.9.8-anan.17/AnAnTV-5.9.8-anan.17-armeabi-v7a.apk",
+    "cdnUrl": "https://aka.doubaocdn.com/s/edUD2W1eBo",
+    "size": 45752599,
+    "sha256": "27a77dcbe957a1ec5913e008bf7175c5039fc16435382e5574065801ad6c258c"
   },
   "arm64": {
-    "url": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/download/v5.9.8-anan.16/AnAnTV-5.9.8-anan.16-arm64-v8a.apk",
-    "cdnUrl": "https://aka.doubaocdn.com/s/tTLCdsrVgO",
-    "size": 52707929,
-    "sha256": "7454fd0ddcad689438e4b3cc5806c9f38f78f8b9b73e57c74da43a76f0ae882e"
+    "url": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/download/v5.9.8-anan.17/AnAnTV-5.9.8-anan.17-arm64-v8a.apk",
+    "cdnUrl": "https://aka.doubaocdn.com/s/BL6OuH0WcH",
+    "size": 52707925,
+    "sha256": "1ca3700b4490d2dda39d7566cd3f56c2054b78a8084fdf7621a862a8512b6e68"
   },
   "sha256Sums": {
-    "url": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/download/v5.9.8-anan.16/SHA256SUMS-anan.16.txt",
-    "cdnUrl": "https://aka.doubaocdn.com/s/BgmXoigGqF"
+    "url": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/download/v5.9.8-anan.17/SHA256SUMS-anan.17.txt",
+    "cdnUrl": "https://aka.doubaocdn.com/s/gKIryhq05n"
   }
 }
