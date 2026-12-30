@@ -1,17 +1,19 @@
 {
-  "versionCode": 59814,
-  "versionName": "5.9.8-anan.14",
-  "tag": "v5.9.8-anan.14",
-  "notes": "安安影视 5.9.8-anan.14（versionCode 59814）\n\n更新内容：\n1. Python / QuickJS 直接内置安装包，首次启动后台自动释放就绪，无需手动安装子模块。\n2. 修复在线升级：静态清单多通道检查绕开接口限流、加速镜像与官方源自动切换、SHA256 校验。\n3. 加快启动速度：配置缓存秒开首屏、本地服务与模块清理移后台线程、投屏延迟自启。",
-  "pageUrl": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/tag/v5.9.8-anan.14",
+  "versionCode": 59815,
+  "versionName": "5.9.8-anan.15",
+  "tag": "v5.9.8-anan.15",
+  "notes": "安安影视 5.9.8-anan.15（versionCode 59815）\n\n更新内容：\n1. Python / QuickJS 直接内置安装包，首次启动后台自动释放就绪，无需手动安装子模块（模块页显示已安装，不可误删）。\n2. 在线升级大提速：新增高速 CDN 首选下载线路（国内几秒下完），自动回退加速镜像与 GitHub 官方源；检查更新改走静态清单绕开 GitHub API 限流；下载完成自动校验 SHA256 与包名。\n3. 加快启动速度：上次成功配置本地缓存秒开首屏、内嵌模块后台预释放、本地 HTTP 服务与模块清理移到后台线程、投屏 DLNA 延迟 8 秒自启减少开机争抢。",
+  "pageUrl": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/tag/v5.9.8-anan.15",
   "armv7": {
-    "url": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/download/v5.9.8-anan.14/AnAnTV-5.9.8-anan.14-armeabi-v7a.apk",
+    "url": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/download/v5.9.8-anan.15/AnAnTV-5.9.8-anan.15-armeabi-v7a.apk",
+    "cdnUrl": "https://aka.doubaocdn.com/s/FrMFWMwes9",
     "size": 45752599,
-    "sha256": "2c6d824a7a40bacd21a657a55a55845fd29485c2238d680bc1789a53f3ff24e0"
+    "sha256": "2c78909ab1342ecdc59161f8a9765caafb132b6df41df18406398f17ed0c2e1f"
   },
   "arm64": {
-    "url": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/download/v5.9.8-anan.14/AnAnTV-5.9.8-anan.14-arm64-v8a.apk",
+    "url": "https://github.com/Aan720-bailian/AnAnTV-Release/releases/download/v5.9.8-anan.15/AnAnTV-5.9.8-anan.15-arm64-v8a.apk",
+    "cdnUrl": "https://aka.doubaocdn.com/s/fIO7GFNnku",
     "size": 52707925,
-    "sha256": "c65728148c9454e3d9af0e98529adfdf36df35f373855a284bb37aa77f97dd01"
+    "sha256": "e7a784c429609d4ed116c71fb313153bfcac1ae28e229d24a2459932427a33cd"
   }
 }
